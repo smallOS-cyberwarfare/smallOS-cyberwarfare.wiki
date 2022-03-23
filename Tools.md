@@ -1,5 +1,5 @@
 ### Attack
-- dig (scan dns)
+- #### [dig](https://example.com/dig) (scan dns)
 - dirfinder (folders scanner)  
 - dirstalk (folders scanner)  
 - domsinkfinder (XSS-DOM sinks highlighter)
